@@ -5,7 +5,7 @@
 Built for **Kipps.AI Developer Hackathon Season 2** — Customer Support track.
 
 - **Repository:** [github.com/sachinn854/kipps-cod-guardian](https://github.com/sachinn854/kipps-cod-guardian)
-- **Demo video (≤ 5 min):** [Watch on YouTube](https://youtu.be/nN69eA2Ll88)
+- **Demo video (≤ 5 min):** [Watch on YouTube](https://youtu.be/YpQyqJiJMs4)
 - **Architecture diagram:** [`docs/architecture.png`](docs/architecture.png)
 - **Screenshots:** [`docs/screenshots/`](docs/screenshots/)
 - **Demo script and test checklist:** [`docs/demo-script.md`](docs/demo-script.md)
@@ -277,7 +277,7 @@ The form stays editable and shows that message. Any other status or a network fa
 
 ### 4. Demo video
 
-Watch the demo video (≤ 5 min): [COD Order Guardian demo](https://youtu.be/nN69eA2Ll88)
+Watch the demo video (≤ 5 min): [COD Order Guardian demo](https://youtu.be/YpQyqJiJMs4)
 
 ## Screenshots
 
