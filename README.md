@@ -6,7 +6,7 @@ Built for **Kipps.AI Developer Hackathon Season 2** — Customer Support track.
 
 - **Repository:** [github.com/sachinn854/kipps-cod-guardian](https://github.com/sachinn854/kipps-cod-guardian)
 - **Live frontend:** _add the deployed URL before submission_
-- **Demo video (≤ 5 min):** _add the video link before submission_
+- **Demo video (≤ 5 min):** [Watch on YouTube](https://youtu.be/nN69eA2Ll88)
 - **Architecture diagram:** [`docs/architecture.png`](docs/architecture.png)
 - **Screenshots:** [`docs/screenshots/`](docs/screenshots/)
 - **Demo script and test checklist:** [`docs/demo-script.md`](docs/demo-script.md)
@@ -278,7 +278,7 @@ The form stays editable and shows that message. Any other status or a network fa
 
 ### 4. Demo video
 
-_Add the public video link here before submission: `TODO_DEMO_VIDEO_URL`._
+Watch the demo video (≤ 5 min): [COD Order Guardian demo](https://youtu.be/nN69eA2Ll88)
 
 ## Screenshots
 
@@ -355,7 +355,7 @@ Built for the Kipps.AI Developer Hackathon Season 2, Customer Support track.
 - [ ] Rotate the Kipps API key and update the n8n credential.
 - [ ] Replace `n8n/cod-guardian-v2.json` with the real sanitized export.
 - [x] Add screenshots to `docs/screenshots/` (n8n canvas, Kipps campaign).
-- [ ] Record the demo video (≤ 5 min, 9 AM–8 PM IST) and add the link.
+- [x] Record the demo video (≤ 5 min, 9 AM–8 PM IST) and add the link.
 - [ ] Deploy the frontend and add the live URL.
 - [ ] Set the n8n Webhook CORS to the deployed origin.
 - [ ] Submit through the hackathon Google form.
