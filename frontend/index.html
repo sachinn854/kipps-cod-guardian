@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Place your Cash-on-Delivery order and confirm it on WhatsApp before it ships. COD Order Guardian is built with Kipps Contacts and the Kipps WhatsApp agent.">
+  <meta name="theme-color" content="#0c3b2e">
+  <title>COD Guardian · Place your COD order</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230c3b2e'/%3E%3Cpath d='M12 5 7 7v4.2c0 3 2 5.6 5 6.6 3-1 5-3.6 5-6.6V7l-5-2Z' fill='none' stroke='%23c9f27c' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='m10 12 1.5 1.5L14.5 10' fill='none' stroke='%23c9f27c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#order-form" data-i18n="skipToForm">Skip to order form</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="COD Guardian home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 2.9 8.2 7 9.5 4.1-1.3 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">COD Guardian</span>
+          <span class="brand-tag" data-i18n="brandTag">Confirm before you ship</span>
+        </span>
+      </a>
+      <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language to Hindi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z"/></svg>
+        <span id="lang-toggle-label">हिंदी</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">Kipps.AI Hackathon · Customer Support</p>
+          <h1 id="hero-title" data-i18n="heroTitle">Place your COD order</h1>
+          <p class="hero-sub" data-i18n="heroSub">We confirm every Cash-on-Delivery order on WhatsApp before it ships, so your parcel reaches you without the back-and-forth.</p>
+          <ul class="hero-points">
+            <li>
+              <span class="point-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span>
+              <span data-i18n="point1">WhatsApp confirmation before shipping</span>
+            </li>
+            <li>
+              <span class="point-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span>
+              <span data-i18n="point2">AI agent that fixes your address in chat</span>
+            </li>
+            <li>
+              <span class="point-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span>
+              <span data-i18n="point3">A human steps in when you ask</span>
+            </li>
+          </ul>
+        </div>
+
+        <section class="order-card" aria-labelledby="form-title">
+          <div id="form-panel">
+            <div class="card-head">
+              <div>
+                <h2 id="form-title" data-i18n="formTitle">Order details</h2>
+                <p data-i18n="formSub">All fields are required. Takes less than a minute.</p>
+              </div>
+              <span class="cod-chip" data-i18n="codChip">Cash on Delivery</span>
+            </div>
+
+            <div class="demo-box">
+              <div class="demo-row">
+                <span class="demo-label" data-i18n="demoLabel">Fill demo data:</span>
+                <div class="demo-buttons">
+                  <button type="button" class="demo-btn" data-preset="low">
+                    <span class="dot dot-low" aria-hidden="true"></span>
+                    <span data-i18n="demoLow">Low risk</span>
+                  </button>
+                  <button type="button" class="demo-btn" data-preset="medium">
+                    <span class="dot dot-medium" aria-hidden="true"></span>
+                    <span data-i18n="demoMedium">Medium risk</span>
+                  </button>
+                  <button type="button" class="demo-btn" data-preset="high">
+                    <span class="dot dot-high" aria-hidden="true"></span>
+                    <span data-i18n="demoHigh">High risk</span>
+                  </button>
+                </div>
+              </div>
+              <p class="demo-hint" data-i18n="demoHint">Demo fills name, product, amount and address. Your phone number is never changed by a preset.</p>
+            </div>
+
+            <form id="order-form" novalidate autocomplete="on">
+              <div class="field">
+                <label for="name" data-i18n="labelName">Full name</label>
+                <input id="name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="e.g. Sachin" data-i18n-placeholder="placeholderName" aria-describedby="name-error" required>
+                <p class="error" id="name-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="phone" data-i18n="labelPhone">WhatsApp number</label>
+                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit number" data-i18n-placeholder="placeholderPhone" aria-describedby="phone-hint phone-error" required>
+                <p class="hint" id="phone-hint" data-i18n="hintPhone">10 digits, starting with 6–9. No +91.</p>
+                <p class="error" id="phone-error" hidden></p>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="product" data-i18n="labelProduct">Product</label>
+                  <select id="product" name="product" aria-describedby="product-error" required>
+                    <option value="" data-i18n="placeholderProduct">Select a product</option>
+                  </select>
+                  <p class="error" id="product-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label for="amount" data-i18n="labelAmount">Amount (Rs.)</label>
+                  <input id="amount" name="amount" type="number" inputmode="decimal" min="1" step="1" placeholder="e.g. 2499" data-i18n-placeholder="placeholderAmount" aria-describedby="amount-hint amount-error" required>
+                  <p class="hint" id="amount-hint" data-i18n="hintAmount">Auto-filled from the product. You can edit it.</p>
+                  <p class="error" id="amount-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="address" data-i18n="labelAddress">Delivery address</label>
+                <textarea id="address" name="address" rows="3" autocomplete="street-address" placeholder="House / flat, street, area, city, state, 6-digit pincode" data-i18n-placeholder="placeholderAddress" aria-describedby="address-hint address-error" required></textarea>
+                <p class="hint" id="address-hint" data-i18n="hintAddress">At least 10 characters. Include your 6-digit pincode for a smoother confirmation.</p>
+                <p class="error" id="address-error" hidden></p>
+              </div>
+
+              <div class="field field-consent">
+                <label class="checkbox-row" for="consent">
+                  <input id="consent" name="consent" type="checkbox" aria-describedby="consent-error" required>
+                  <span data-i18n="labelConsent">I agree to get order updates on WhatsApp</span>
+                </label>
+                <p class="error" id="consent-error" hidden></p>
+              </div>
+
+              <div class="hp" aria-hidden="true">
+                <label for="website">Website</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div id="form-error" class="form-error" role="alert" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2.8 19.5h18.4L12 3Z"/><path d="M12 9.5v4.5"/><circle cx="12" cy="16.8" r=".9" fill="currentColor" stroke="none"/></svg>
+                <div>
+                  <p id="form-error-text" class="form-error-text"></p>
+                  <p id="form-error-detail" class="form-error-detail" hidden></p>
+                </div>
+              </div>
+
+              <button id="submit-btn" class="btn-primary" type="submit">
+                <span id="submit-label" data-i18n="submit">Place order</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <span data-i18n="successWindow">Messages are sent between 9 AM and 8 PM IST.</span>
+              </p>
+            </form>
+          </div>
+
+          <div id="success-panel" class="success" role="region" aria-labelledby="success-title" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg>
+            </div>
+            <span class="badge" data-i18n="successBadge">Order placed</span>
+            <h2 id="success-title" tabindex="-1" data-i18n="successTitle">Order placed. We have sent a confirmation on WhatsApp. Please reply there to confirm.</h2>
+            <p class="success-body" data-i18n="successBody">Open WhatsApp on your phone and tap Confirm order, Change address or Cancel order.</p>
+
+            <div class="order-id-box">
+              <span class="order-id-label" data-i18n="successOrderIdLabel">Order ID</span>
+              <span class="order-id" id="success-order-id">ORD000000</span>
+            </div>
+
+            <div class="summary">
+              <h3 data-i18n="successSummaryTitle">Order summary</h3>
+              <dl>
+                <div><dt data-i18n="summaryName">Name</dt><dd id="summary-name"></dd></div>
+                <div><dt data-i18n="summaryPhone">WhatsApp</dt><dd id="summary-phone"></dd></div>
+                <div><dt data-i18n="summaryProduct">Product</dt><dd id="summary-product"></dd></div>
+                <div><dt data-i18n="summaryAmount">Amount</dt><dd id="summary-amount"></dd></div>
+                <div id="summary-risk-row" hidden><dt data-i18n="summaryRisk">Risk level</dt><dd><span id="summary-risk" class="risk-pill"></span></dd></div>
+                <div><dt data-i18n="summaryAddress">Delivery address</dt><dd id="summary-address"></dd></div>
+              </dl>
+            </div>
+
+            <p class="success-window">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span data-i18n="successWindow">Messages are sent between 9 AM and 8 PM IST.</span>
+            </p>
+
+            <button type="button" id="new-order-btn" class="btn-secondary" data-i18n="placeAnother">Place another order</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="how wrap" aria-labelledby="how-title">
+      <div class="how-head">
+        <h2 id="how-title" data-i18n="howTitle">How it works</h2>
+        <p data-i18n="howSub">Five steps from this form to a confirmed delivery.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3 data-i18n="step1Title">You place the order</h3>
+          <p data-i18n="step1Body">The form sends one request to an n8n webhook.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3 data-i18n="step2Title">Risk check</h3>
+          <p data-i18n="step2Body">n8n scores the order: Low, Medium or High risk.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3 data-i18n="step3Title">Saved in Kipps Contacts</h3>
+          <p data-i18n="step3Body">A contact is created with stage New and the order details.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <h3 data-i18n="step4Title">WhatsApp confirmation</h3>
+          <p data-i18n="step4Body">A template message arrives with Confirm order, Change address and Cancel order.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">5</span>
+          <h3 data-i18n="step5Title">AI agent + human handoff</h3>
+          <p data-i18n="step5Body">COD Guardian confirms, updates the address, cancels, or escalates to a human with a team alert.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span data-i18n="footerMade">Built for Kipps.AI Hackathon Season 2 · Customer Support track</span>
+      <span class="footer-links">
+        <span class="footer-hours">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span data-i18n="footerHours">Messages only between 9 AM and 8 PM IST</span>
+        </span>
+        <span aria-hidden="true">·</span>
+        <a id="github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" data-i18n="footerGithub">GitHub repo</a>
+      </span>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="text-align:center;padding:0 20px 30px;color:#b42318;font-weight:600">
+      JavaScript is needed to validate and place your order. Please enable it and reload.
+    </p>
+  </noscript>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
