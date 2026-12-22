@@ -290,6 +290,8 @@ Watch the demo video (≤ 5 min): [COD Order Guardian demo](https://youtu.be/nN6
 
 ![Kipps COD order confirmation campaign](docs/screenshots/kipps-campaign.png)
 
+**n8n execution clip** — [watch the workflow run successfully (`n8n-execution.mp4`)](docs/screenshots/n8n-execution.mp4)
+
 ## Repository structure
 
 ```text
