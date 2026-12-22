@@ -5,7 +5,6 @@
 Built for **Kipps.AI Developer Hackathon Season 2** — Customer Support track.
 
 - **Repository:** [github.com/sachinn854/kipps-cod-guardian](https://github.com/sachinn854/kipps-cod-guardian)
-- **Live frontend:** _add the deployed URL before submission_
 - **Demo video (≤ 5 min):** [Watch on YouTube](https://youtu.be/nN69eA2Ll88)
 - **Architecture diagram:** [`docs/architecture.png`](docs/architecture.png)
 - **Screenshots:** [`docs/screenshots/`](docs/screenshots/)
@@ -133,7 +132,7 @@ Webhook -> Validate -> Pincode Check -> Code (risk score)
 | **HTTP Request** | POSTs the order to the Kipps campaign webhook with the Kipps API key from an n8n credential |
 | **Respond to Webhook** | Returns `200 {status, order_id, risk_level}`; validation failures return `400 {error}` |
 
-The Code node logic is kept standalone in [`n8n/risk-score.js`](n8n/risk-score.js). A sanitized workflow skeleton is in [`n8n/cod-guardian-v2.json`](n8n/cod-guardian-v2.json) — replace it with your real export before submission, with credentials removed.
+The Code node logic is kept standalone in [`n8n/risk-score.js`](n8n/risk-score.js). A sanitized workflow export is in [`n8n/cod-guardian-v2.json`](n8n/cod-guardian-v2.json) (credentials removed; configure your own credentials after import).
 
 ### Risk scoring rules
 
@@ -306,7 +305,7 @@ kipps-cod-guardian/
     demo-script.md                timed demo script + test checklist
     screenshots/                  n8n canvas and Kipps campaign screenshots
   n8n/
-    cod-guardian-v2.json          sanitized workflow skeleton (placeholders only)
+    cod-guardian-v2.json          sanitized workflow export (credentials removed)
     risk-score.js                 Code node logic: phone cleanup + risk scoring
   kipps/
     agent-prompt.md               COD Guardian instructions and examples
@@ -321,8 +320,7 @@ kipps-cod-guardian/
 ## Security
 
 - **No secrets in the repo.** The Kipps API key and Gemini key live only in n8n credentials and Kipps settings. The browser only knows the public n8n webhook URL.
-- `.env`, `.env.*` (except `.env.example`), `node_modules/`, local spec files and `api.txt` are ignored by git.
-- The Kipps key that appeared in earlier chats must be **rotated** and the n8n credential updated.
+- `.env`, `.env.*` (except `.env.example`), `node_modules/` and local secret files are ignored by git.
 - Phone numbers in README and screenshots are masked (e.g. `91XXXXXX6139`). Use only the owner's own or consented numbers for testing.
 - Each accepted order sends a paid WhatsApp template message. Do not auto-submit, loop or load-test the form.
 
@@ -333,7 +331,6 @@ kipps-cod-guardian/
 - **Orders come from this custom form**, not a live Shopify/WooCommerce store. The same webhook can be fed by any store later.
 - **The reminder depends on read receipts** and arrives about an hour after the first message is read.
 - **Each order costs paid WhatsApp template messages.**
-- The n8n workflow skeleton in this repo is sanitized and must be replaced with the real export.
 
 ## Future work
 
@@ -346,20 +343,10 @@ kipps-cod-guardian/
 
 ## Demo script
 
-The 5-minute recording plan, pre-recording checklist and open items are in [`docs/demo-script.md`](docs/demo-script.md). Record between **9 AM and 8 PM IST** so template messages are delivered immediately, with read receipts enabled on the test phone.
+The 5-minute recording plan and checklist are in [`docs/demo-script.md`](docs/demo-script.md). Record between **9 AM and 8 PM IST** so template messages are delivered immediately, with read receipts enabled on the test phone.
 
 ## Author
 
 **Sachin Yadav** — [github.com/sachinn854](https://github.com/sachinn854)
 
 Built for the Kipps.AI Developer Hackathon Season 2, Customer Support track.
-
-## Open items before submission
-
-- [ ] Rotate the Kipps API key and update the n8n credential.
-- [ ] Replace `n8n/cod-guardian-v2.json` with the real sanitized export.
-- [x] Add screenshots to `docs/screenshots/` (n8n canvas, Kipps campaign).
-- [x] Record the demo video (≤ 5 min, 9 AM–8 PM IST) and add the link.
-- [ ] Deploy the frontend and add the live URL.
-- [ ] Set the n8n Webhook CORS to the deployed origin.
-- [ ] Submit through the hackathon Google form.
