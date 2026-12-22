@@ -1,11 +1,8 @@
-# Screenshots to add
+# Screenshots
 
-Add these five PNG files (mask real phone numbers before adding):
-
-| File | What it should show |
+| File | What it shows |
 | --- | --- |
-| `n8n-canvas.png` | The published v2 workflow canvas: Webhook → Validate → Pincode Check → Code risk score → Risk Router → High-risk email alert → HTTP to Kipps → Respond |
-| `kipps-campaign.png` | Active `cod-order-confirmation` campaign with trigger, 3-button template and reminder |
-| `agent-config.png` | COD Guardian agent: custom prompt, Gemini model, `manage_contact` and `notify_team_on_whatsapp` |
-| `whatsapp-chats.png` | WhatsApp chats: confirmation, Hinglish address change, cancel, escalation |
-| `contacts-page.png` | Kipps Contacts page showing stage, order_id, amount, address, risk_level, attempts and language |
+| `n8n-canvas.png` | Published COD Guardian v2 workflow: Webhook -> IF -> Pincode Check -> Code -> Risk Router -> High Risk Alert -> HTTP Request1 -> Respond Success |
+| `kipps-campaign.png` | Kipps campaign: Order Webhook -> Confirm Order Message (`cod_order_confirmation` template) |
+
+Phone number in the campaign screenshot is masked (`+91 XXXXXX 4753`).

@@ -282,13 +282,13 @@ _Add the public video link here before submission: `TODO_DEMO_VIDEO_URL`._
 
 ## Screenshots
 
-Add these files to [`docs/screenshots/`](docs/screenshots/):
+**n8n v2 workflow canvas** (published, Low/Medium/High routing, risk alert and Kipps HTTP node):
 
-- `n8n-canvas.png` — the full v2 workflow canvas
-- `kipps-campaign.png` — the active `cod-order-confirmation` campaign
-- `agent-config.png` — COD Guardian prompt, Gemini model and functions
-- `whatsapp-chats.png` — confirmation, address change, cancel and escalation
-- `contacts-page.png` — a Kipps Contact with stage, risk and order fields
+![n8n COD Guardian v2 workflow canvas](docs/screenshots/n8n-canvas.png)
+
+**Kipps campaign** (`Order Webhook` triggering the `cod_order_confirmation` template):
+
+![Kipps COD order confirmation campaign](docs/screenshots/kipps-campaign.png)
 
 ## Repository structure
 
@@ -300,7 +300,7 @@ kipps-cod-guardian/
   docs/
     architecture.png              end-to-end v2 flow diagram
     demo-script.md                timed demo script + test checklist
-    screenshots/                  n8n, Kipps, agent, WhatsApp and Contacts screenshots
+    screenshots/                  n8n canvas and Kipps campaign screenshots
   n8n/
     cod-guardian-v2.json          sanitized workflow skeleton (placeholders only)
     risk-score.js                 Code node logic: phone cleanup + risk scoring
@@ -354,7 +354,7 @@ Built for the Kipps.AI Developer Hackathon Season 2, Customer Support track.
 
 - [ ] Rotate the Kipps API key and update the n8n credential.
 - [ ] Replace `n8n/cod-guardian-v2.json` with the real sanitized export.
-- [ ] Add the five screenshots to `docs/screenshots/`.
+- [x] Add screenshots to `docs/screenshots/` (n8n canvas, Kipps campaign).
 - [ ] Record the demo video (≤ 5 min, 9 AM–8 PM IST) and add the link.
 - [ ] Deploy the frontend and add the live URL.
 - [ ] Set the n8n Webhook CORS to the deployed origin.
